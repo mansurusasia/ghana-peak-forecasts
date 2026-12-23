@@ -1,0 +1,16 @@
+year,forecast_MW,actual_MW,forecast_source,actual_source
+2011,1720,1745,"Energy Outlook 2011 Table 10, 1,610-1,720 (high side = system)",Energy Outlook 2012 p.2
+2012,1800,1871,"Energy Outlook 2012 Table 11, 1,700-1,800 (high side = system)",Energy Outlook 2013 p.2
+2013,1900,1943,"Energy Outlook 2013 Table 10, 1,800-1,900 (high side = system)",Energy Outlook 2014 p.2
+2014,2250,2061,"Energy Outlook 2014 summary table, 2,200-2,300 (midpoint)",Energy Outlook 2015 p.2
+2015,2800,2118,"Energy Outlook 2015 summary table, 2,700-2,900 (midpoint; text gives lower ranges)",Energy Outlook 2016 p.2
+2016,2477,2087,Energy Outlook 2016 summary table and 2016 Supply Plan,Supply Plan 2017 p.18
+2017,2386,2192,Supply Plan 2017,Supply Plan 2018
+2018,2523,2525,Supply Plan 2018,Supply Plan 2019
+2019,2666,2804,Supply Plan 2019 base case,Supply Plan 2020
+2020,3115,3090,Supply Plan 2020,Supply Plan 2021
+2021,3304,3246,Supply Plan 2021,Supply Plan 2022
+2022,3545,3469,Supply Plan 2022,Supply Plan 2025 p.24
+2023,3673,3618,Supply Plan 2025 p.24,Supply Plan 2025 p.24
+2024,3953,3952,Supply Plan 2025 p.24,Supply Plan 2025 p.24
+2025,4338,4283,Supply Plan 2025,Energy Outlook 2026
