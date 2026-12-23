@@ -1,0 +1,66 @@
+TABLE 3
+                                                     months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p
+Official                                                 91  127.064   3.799   20.004     0.000       0 of 8    NaN
+Seasonal naive                                           91  244.720   7.289 -236.897    92.596       1 of 8  0.016
+Naive with growth                                        91  132.912   3.880   26.180     4.602       4 of 8  0.742
+Holt-Winters                                             91   99.293   2.912  -22.755   -21.856       7 of 8  0.031
+Year-ahead statistical model                             91  109.622   3.181    1.713   -13.727       6 of 8  0.367
+Year-ahead statistical model averaged with official      91  105.276   3.092   10.858   -17.147       7 of 8  0.023
+
+TABLE S1 (without the hybrid)
+      Official  Seasonal naive  Naive with growth  Holt-Winters  Year-ahead statistical model  Year-ahead statistical model averaged with official
+2019      76.5           261.5              144.6          72.1                          79.6                                                 67.8
+2020     156.3           219.0               74.1          86.0                          78.1                                                 92.5
+2021      82.7           243.9               85.5          44.9                          62.7                                                 61.9
+2022     106.9           204.8               76.1          75.6                          75.6                                                 73.2
+2023     102.5           132.6               72.9          92.4                          74.1                                                 73.8
+2024     146.4           130.3              135.7         156.6                         145.1                                                143.9
+2025     245.2           469.5              248.6         195.9                         222.3                                                233.7
+2026      95.4           288.0              257.2          74.0                         157.3                                                100.6
+
+Holm-corrected p: {'Seasonal naive': 0.078, 'Year-ahead statistical model averaged with official': 0.094, 'Holt-Winters': 0.094, 'Year-ahead statistical model': 0.734, 'Naive with growth': 0.742}
+95 % interval for the change of the year-ahead statistical model: -31 % to +6 %
+chance of detecting a true reduction of 20 %: 36 %
+chance of detecting a true reduction of 30 %: 65 %
+in-year correction, April to December: 67 months, MAE 128.9 to 111.4 MW, -13.6 %, 3 of 8, p = 0.648
+in-year correction, July to December: 43 months, MAE 136.7 to 113.9 MW, -16.7 %, 3 of 8, p = 0.617
+in-year correction, without 2025: 58 months, MAE 110.4 to 112.1 MW, +1.6 %, 2 of 7, p = 0.766
+range of p when one year is left out: {'Holt-Winters': (0.016, 0.062), 'Year-ahead statistical model averaged with official': (0.016, 0.047)}
+
+TABLE S3
+                                                     months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p  MAE_with_data_to_31_December
+Official                                                 69  138.860   4.161   20.324     0.000       0 of 8    NaN                       138.860
+Naive with growth                                        69  152.596   4.515   35.406     9.892       5 of 8  0.633                       144.899
+Holt-Winters                                             69  141.589   4.143   -3.603     1.966       6 of 8  0.867                       104.129
+Year-ahead statistical model                             69  140.560   4.123   15.901     1.224       5 of 8  0.945                       118.878
+Year-ahead statistical model averaged with official      69  129.421   3.822   18.113    -6.798       5 of 8  0.297                       116.512
+change of the year-ahead statistical model on the same months with data to 31 December: -14.4 %
+without 2025: -6.7 %, p = 0.859
+
+domestic peak plus exports exceeds the system peak by 63 MW on average
+
+TABLE S4
+                                Year-ahead statistical model change_%  Year-ahead statistical model p_value  Holt-Winters change_%  Holt-Winters p_value  Year-ahead statistical model averaged with official change_%  Year-ahead statistical model averaged with official p_value  In-year correction change_%  In-year correction p_value
+Main analysis                                                 -13.862                                 0.367                -22.126                 0.031                                                       -17.223                                                        0.023                      -13.594                       0.648
+November 2017 peak of 2,192 MW                                -14.424                                 0.336                -21.840                 0.023                                                       -17.497                                                        0.023                      -13.594                       0.648
+2019 high case                                                -12.860                                 0.391                -21.004                 0.047                                                       -16.446                                                        0.039                      -11.899                       0.711
+2025 Supply Plan                                               -5.616                                 0.820                -14.579                 0.188                                                       -27.908                                                        0.023                       -8.390                       0.789
+Conflicting official values                                   -15.196                                 0.367                -21.756                 0.031                                                       -17.919                                                        0.023                      -20.357                       0.445
+2024 inputs lowered                                           -10.351                                 0.484                -20.248                 0.031                                                       -15.594                                                        0.062                      -13.325                       0.664
+Data up to November only                                      -11.127                                 0.359                 -8.542                 0.398                                                       -16.828                                                        0.047                          NaN                         NaN
+Load shedding months removed                                  -16.175                                 0.344                -24.528                 0.117                                                       -18.434                                                        0.016                      -15.053                       0.641
+
+TABLE S5
+                                                     months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p
+Method of Abubakar et al. (2024)                         91  113.465   3.365  -10.684     0.000       0 of 8    NaN
+Official                                                 91  127.064   3.799   20.004    11.985       4 of 8  0.656
+Year-ahead statistical model                             91  109.622   3.181    1.713    -3.388       4 of 8  0.797
+Holt-Winters                                             91   99.293   2.912  -22.755   -12.491       6 of 8  0.234
+Year-ahead statistical model averaged with official      91  105.276   3.092   10.858    -7.218       5 of 8  0.555
+version with quarterly averages: MAE 114.5 MW
+
+SECTION S3, main analysis
+                        months   MAE_MW  MAPE_%  bias_MW  change_% years_better     p
+Official                    40  140.161   3.881    4.205    19.835       3 of 5  0.75
+In-year correction          40  116.962   3.247   31.244     0.000       0 of 5   NaN
+Neuro-fuzzy correction      40  139.172   3.728  -80.175    18.989       4 of 5  1.00

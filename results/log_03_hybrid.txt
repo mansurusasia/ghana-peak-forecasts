@@ -1,0 +1,45 @@
+TABLE 4
+                                      months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p
+Official                                  91  127.064   3.799   20.004     0.000       0 of 8    NaN
+Proposed hybrid                           91   94.812   2.836   10.375   -25.382       8 of 8  0.008
+Updated statistical part                  91   96.513   2.891    0.746   -24.044       6 of 8  0.039
+Year-ahead average of four forecasts      91  101.336   2.983    0.735   -20.248       6 of 8  0.039
+
+ERROR BY YEAR
+      Official  Proposed hybrid  Updated statistical part  Year-ahead average of four forecasts  Hybrid set once a year
+2019      76.5             74.1                      89.4                                  74.3                    67.8
+2020     156.3            100.2                     110.0                                  86.6                    92.5
+2021      82.7             53.6                      48.5                                  58.2                    61.8
+2022     106.9             87.1                      75.3                                  65.5                    73.2
+2023     102.5             79.8                      86.2                                  75.6                    73.8
+2024     146.4            111.3                     102.8                                 148.5                   143.9
+2025     245.2            169.0                     159.9                                 212.7                   233.7
+2026      95.4             83.3                     102.5                                  95.9                   101.1
+
+Holm-corrected p: {'Proposed hybrid': 0.023, 'Updated statistical part': 0.078, 'Year-ahead average of four forecasts': 0.078}
+hybrid against the hybrid set once a year: -10.0 %, 4 of 8, p = 0.320
+hybrid against its statistical part alone: -1.8 %, 4 of 8, p = 0.641
+squared error: yearly level -65 %, within the year -9 %
+closer than the official forecast in 62 of 91 months; within 5 %: hybrid 72, official 62
+December 2025: {'Official': 4125, 'Proposed hybrid': 4171, 'Updated statistical part': 4217, 'Year-ahead average of four forecasts': 4060}, actual 4283
+
+TABLE S6
+                                   months  official_MAE_MW  hybrid_MAE_MW  change_% years_better      p  statistical_part_change_%
+Main analysis, three months ahead      91            127.1           94.8     -25.4       8 of 8  0.008                      -24.0
+Publication delay of one month         91            127.1           94.4     -25.7       8 of 8  0.008                      -22.9
+2025 Supply Plan                       91            116.0           86.5     -25.5       8 of 8  0.008                      -16.8
+Load shedding months removed           82            126.3           94.5     -25.2       8 of 8  0.008                      -25.7
+Only months after issue                69            138.9          103.7     -25.3       7 of 8  0.023                      -26.8
+April to December only                 67            128.9           89.0     -31.0       7 of 8  0.023                      -33.5
+Without 2019                           79            134.7           98.0     -27.3       7 of 7  0.016                      -27.6
+Without 2020                           79            122.6           94.0     -23.3       7 of 7  0.016                      -23.0
+Without 2021                           79            133.8          101.1     -24.5       7 of 7  0.016                      -22.4
+Without 2022                           79            130.1           96.0     -26.2       7 of 7  0.016                      -23.4
+Without 2023                           79            130.8           97.1     -25.8       7 of 7  0.016                      -25.0
+Without 2024                           81            124.7           92.8     -25.6       7 of 7  0.016                      -23.2
+Without 2025                           79            109.1           83.5     -23.4       7 of 7  0.016                      -20.4
+Without 2026                           82            130.5           96.1     -26.4       7 of 7  0.016                      -26.6
+1 month ahead                          91            127.1           88.4     -30.4       8 of 8  0.008                      -31.4
+2 months ahead                         91            127.1           93.3     -26.6       7 of 8  0.016                      -25.4
+5 months ahead                         91            127.1           96.2     -24.3       7 of 8  0.016                      -17.2
+6 months ahead                         91            127.1           98.5     -22.5       8 of 8  0.008                      -12.2

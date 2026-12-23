@@ -1,0 +1,48 @@
+TABLE 1
+                           months   MAE_MW  MAPE_%  bias_MW  months_too_low  level_share_%
+2017                           12  129.250   6.262  128.950               1         67.228
+2018                           12   61.961   2.685   60.072               2         60.566
+2019                           12   76.493   2.860  -43.778               9         21.284
+2020                           12  156.322   5.631  156.322               0         74.236
+2021                           12   82.667   2.665   69.667               3         46.167
+2022                           12  106.917   3.301  100.583               1         58.218
+2023                           12  102.516   3.084   64.416               5         19.882
+2024                           10  146.354   4.193  109.782               2         42.816
+2025                           12  245.167   6.124 -245.167              12         83.225
+2026                            9   95.368   2.194  -55.777               6         14.849
+All                           115  120.499   3.939   35.553              41         59.370
+2025 Supply Plan               12  161.642   4.087  161.642               0         76.646
+All with 2025 Supply Plan     115  111.783   3.727   78.003              29         53.544
+
+within 5 %: 76; above 10 %: 6; too high: 73; too low: 41
+yearly bias with the Energy Outlook for 2025: too high in 7 of 10 years, p = 0.387
+yearly bias with the Supply Plan for 2025: too high in 8 of 10 years, p = 0.014
+level share if the months were unrelated: 13 %
+2020: growth of the mean peak, forecast 14.3 %, actual 8.3 %
+2025: growth of the mean peak, forecast 6.4 %, actual 13.3 %
+load shedding months removed, main series: 101 months, MAPE 4.06 %, bias +26.8 MW, p = 0.441
+load shedding months removed, 2025 Supply Plan: 101 months, MAPE 3.81 %, bias +75.2 MW, p = 0.025
+
+TABLE 2
+      forecast_MW  actual_MW  official_error_%  benchmark_error_%
+year                                                             
+2011         1720       1745              -1.4              -11.5
+2012         1800       1871              -3.8               -2.4
+2013         1900       1943              -2.2                4.0
+2014         2250       2061               9.2                1.1
+2015         2800       2118              32.2                4.8
+2016         2477       2087              18.7                8.6
+2017         2386       2192               8.9               -1.3
+2018         2523       2525              -0.1              -10.4
+2019         2666       2804              -4.9               -5.1
+2020         3115       3090               0.8               -3.5
+2021         3304       3246               1.8                2.7
+2022         3545       3469               2.2                2.2
+2023         3673       3618               1.5                5.1
+2024         3953       3952               0.0               -1.6
+2025         4338       4283               1.3               -1.2
+
+official: 11.2 % in 2011 to 2016, 2.4 % in 2017 to 2025, p = 0.023
+all years: official 5.9 %, benchmark 4.4 %, p = 0.567
+2017 to 2025: official 2.4 %, benchmark 3.7 %, p = 0.449
+lowest 2015 figure of the Outlook text: 7.3 % in 2011 to 2016, p = 0.046

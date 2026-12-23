@@ -1,0 +1,6 @@
+,months,MAE_MW,MAPE_%,bias_MW,change_%,years_better,p
+Method of Abubakar et al. (2024),91,113.465,3.365,-10.684,0.0,0 of 8,
+Official,91,127.064,3.799,20.004,11.985,4 of 8,0.656
+Year-ahead statistical model,91,109.622,3.181,1.713,-3.388,4 of 8,0.797
+Holt-Winters,91,99.293,2.912,-22.755,-12.491,6 of 8,0.234
+Year-ahead statistical model averaged with official,91,105.276,3.092,10.858,-7.218,5 of 8,0.555

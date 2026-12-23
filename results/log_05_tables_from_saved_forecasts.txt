@@ -1,0 +1,15 @@
+TABLE 3 of the paper
+                                                     months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p
+Official                                                 91  127.064   3.799   20.004     0.000       0 of 8    NaN
+Seasonal naive                                           91  244.720   7.289 -236.897    92.596       1 of 8  0.016
+Naive with growth                                        91  132.912   3.880   26.180     4.602       4 of 8  0.742
+Holt-Winters                                             91   99.108   2.907  -22.448   -22.001       7 of 8  0.031
+Year-ahead statistical model                             91  109.475   3.176    1.866   -13.843       6 of 8  0.367
+Year-ahead statistical model averaged with official      91  105.220   3.090   10.935   -17.191       7 of 8  0.023
+
+TABLE 4 of the paper
+                                      months   MAE_MW  MAPE_%  bias_MW  change_% years_better      p
+Official                                  91  127.064   3.799   20.004     0.000       0 of 8    NaN
+Proposed hybrid                           91   94.828   2.837   10.403   -25.370       8 of 8  0.008
+Updated statistical part                  91   96.570   2.893    0.802   -23.999       6 of 8  0.039
+Year-ahead average of four forecasts      91  101.243   2.980    0.826   -20.321       6 of 8  0.039

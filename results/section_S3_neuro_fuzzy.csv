@@ -1,0 +1,4 @@
+,months,MAE_MW,MAPE_%,bias_MW,change_%,years_better,p
+Official,40,140.161,3.881,4.205,19.835,3 of 5,0.75
+In-year correction,40,116.962,3.247,31.244,0.0,0 of 5,
+Neuro-fuzzy correction,40,139.172,3.728,-80.175,18.989,4 of 5,1.0

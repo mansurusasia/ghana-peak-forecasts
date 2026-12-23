@@ -1,0 +1,7 @@
+,months,MAE_MW,MAPE_%,bias_MW,change_%,years_better,p
+Official,91,127.064,3.799,20.004,0.0,0 of 8,
+Seasonal naive,91,244.72,7.289,-236.897,92.596,1 of 8,0.016
+Naive with growth,91,132.912,3.88,26.18,4.602,4 of 8,0.742
+Holt-Winters,91,99.108,2.907,-22.448,-22.001,7 of 8,0.031
+Year-ahead statistical model,91,109.475,3.176,1.866,-13.843,6 of 8,0.367
+Year-ahead statistical model averaged with official,91,105.22,3.09,10.935,-17.191,7 of 8,0.023

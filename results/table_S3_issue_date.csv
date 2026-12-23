@@ -1,0 +1,6 @@
+,months,MAE_MW,MAPE_%,bias_MW,change_%,years_better,p,MAE_with_data_to_31_December
+Official,69,138.86,4.161,20.324,0.0,0 of 8,,138.86
+Naive with growth,69,152.596,4.515,35.406,9.892,5 of 8,0.633,144.899
+Holt-Winters,69,141.589,4.143,-3.603,1.966,6 of 8,0.867,104.129
+Year-ahead statistical model,69,140.56,4.123,15.901,1.224,5 of 8,0.945,118.878
+Year-ahead statistical model averaged with official,69,129.421,3.822,18.113,-6.798,5 of 8,0.297,116.512

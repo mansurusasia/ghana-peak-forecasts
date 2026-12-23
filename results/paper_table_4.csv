@@ -1,0 +1,5 @@
+,months,MAE_MW,MAPE_%,bias_MW,change_%,years_better,p
+Official,91,127.064,3.799,20.004,0.0,0 of 8,
+Proposed hybrid,91,94.828,2.837,10.403,-25.37,8 of 8,0.008
+Updated statistical part,91,96.57,2.893,0.802,-23.999,6 of 8,0.039
+Year-ahead average of four forecasts,91,101.243,2.98,0.826,-20.321,6 of 8,0.039
